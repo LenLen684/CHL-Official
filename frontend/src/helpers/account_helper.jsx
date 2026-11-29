@@ -23,13 +23,18 @@ const all_members = [
         twitch: ""
     },
     {
+        name: "CHL Bymbol",
+        tag: "CHL1",
+        twitch: ""
+    },
+    {
         name: "muhahaha1000",
         tag: "NA1",
         twitch: ""
     },
     {
-        name: "CHL DoubleM",
-        tag: "TTV",
+        name: "CHL Huginn",
+        tag: "5300",
         twitch: ""
     },
     {
@@ -38,10 +43,10 @@ const all_members = [
         twitch: "https://www.twitch.tv/alextruther"
     },
     {
-        name: "CHL Huginn",
-        tag: "5300",
+        name: "CHL DoubleM",
+        tag: "TTV",
         twitch: ""
-    }
+    },
 ]
 
 const valorant_card_ids = [

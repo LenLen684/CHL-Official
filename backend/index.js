@@ -1,3 +1,4 @@
+import { httpServerHandler } from "cloudflare:node";
 const express = require('express');
 const league = require('./routes/league');
 const val = require('./routes/valorant')
@@ -40,4 +41,7 @@ app.use(cors());
 
 }
 
-app.listen(8080, '127.0.0.1', () => console.log('Server running on port 8080'));
+// This is specifically for local development
+// app.listen(8080, '127.0.0.1', () => console.log('Server running on port 8080'));
+
+export default httpServerHandler({ port: 3000 });

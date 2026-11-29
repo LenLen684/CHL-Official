@@ -201,7 +201,7 @@ function gameDataFilter(rawData) {
     let outcome = {}
     for (let index = 0; index < rawData.players.length; index++) {
         const t = rawData.teams[index];
-
+        console.log(t)
         if (t.won) {
             outcome = {
                 winning_team: t.team_id,
