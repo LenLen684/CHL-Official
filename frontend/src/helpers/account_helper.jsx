@@ -18,18 +18,8 @@ const all_members = [
         twitch: ""
     },
     {
-        name: "CHL OrderedChaos",
-        tag: "7975",
-        twitch: ""
-    },
-    {
         name: "muhahaha1000",
         tag: "NA1",
-        twitch: ""
-    },
-    {
-        name: "CHL DoubleM",
-        tag: "TTV",
         twitch: ""
     },
     {
@@ -38,8 +28,23 @@ const all_members = [
         twitch: "https://www.twitch.tv/alextruther"
     },
     {
+        name: "CHL Bymbol",
+        tag: "CHL1",
+        twitch: ""
+    },
+    {
+        name: "CHL OrderedChaos",
+        tag: "7975",
+        twitch: ""
+    },
+    {
         name: "CHL Huginn",
         tag: "5300",
+        twitch: ""
+    },
+    {
+        name: "CHL DoubleM",
+        tag: "TTV",
         twitch: ""
     }
 ]
