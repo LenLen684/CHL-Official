@@ -1,8 +1,13 @@
 {
-  "name": "express-backend",
-  "main": "index.js",
-  "compatibility_date": "2026-11-28",
-  "compatibility_flags": [
-    "nodejs_compat"
-  ]
+	"name": "express-backend",
+	"main": "index.js",
+	"compatibility_date": "2026-11-28",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"observability": {
+		"logs": {
+			"enabled": true
+		}
+	}
 }

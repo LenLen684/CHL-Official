@@ -13,9 +13,9 @@ function setTimer(res) {
     pastCallTimer.lastCode = res.status;
 }
 
-function apiCall(url, req) {
+async function apiCall(url, req) {
     if (pastCallTimer.lastCode == 200 || pastCallTimer.recall) {
-        return fetch(url, {
+        return await fetch(url, {
             method: "GET",
             headers: {
                 "Authorization": API_Key

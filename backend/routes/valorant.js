@@ -63,7 +63,7 @@ exports.getLastMatch = async (req,res) => {
                 console.log(games)
                 res.json(games);
             })
-            handler.fillMatchHistory(req.params.name, req.params.tag)
+        void handler.fillMatchHistory(req.params.name, req.params.tag)
     } catch (error) {
         res.status(500).send('Internal Server Error')
     }
@@ -73,6 +73,7 @@ exports.getLastMatch = async (req,res) => {
 
 exports.getLastCharacterPlayed = async (req, res) => {
     try {
+        console.log("Get char start")
         const user = await valDB.readLastCharacterPlayed(req.params.name, req.params.tag)
         if (user) {
             res.json(user)

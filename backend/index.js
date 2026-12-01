@@ -41,7 +41,12 @@ app.use(cors());
 
 }
 
-// This is specifically for local development
-// app.listen(8080, '127.0.0.1', () => console.log('Server running on port 8080'));
 
-export default httpServerHandler({ port: 3000 });
+app.use((req, res) => {
+      res.status(404).send();
+});
+
+// This is specifically for local development
+app.listen(8080, '127.0.0.1', () => console.log('Server running on port 8080'));
+
+export default httpServerHandler({ port: 8080 });
